@@ -5,10 +5,9 @@ Je cherche un stage en intelligence artificielle.
 
 ## Intelligence artificielle
 
-- **Détection de feux de forêt sur images** (2026, projet en binôme) : comparaison de cinq architectures
+- **Détection de feux de forêt sur images** (2026) : six entraînements de modèles sur cinq architectures
   (VGG16, ResNet18, EfficientNetV2, ViT, ConvNeXt V2) en transfer learning, réglage des hyperparamètres
-  avec Optuna, explicabilité avec Grad-CAM. 88,5 % d'exactitude sur le jeu de test, 4e sur 21 équipes
-  au classement Kaggle.
+  avec Optuna, explicabilité avec Grad-CAM. Meilleur modèle : 88,5 % d'exactitude sur le jeu de test.
 - **Prédiction de résultats électoraux** (projet d'équipe) : fusion et nettoyage de jeux de données socio-démographiques,
   modèles XGBoost et réseau de neurones. Code : [Svenson1/ML_Project](https://github.com/Svenson1/ML_Project)
 - **Réseau de fibre optique, avec le Lab d'Innovation Ni2** (en cours, projet d'équipe) : analyses
